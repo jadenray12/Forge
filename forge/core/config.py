@@ -19,7 +19,7 @@ class ServerConfig(BaseModel):
 
 class ModelConfig(BaseModel):
     base_url: str = "http://localhost:11434/v1"
-    model: str = "llama3"
+    model: str = "qwen3.5:0.8b"
     max_tokens: int = 4096
 
 
